@@ -8,7 +8,7 @@
 
 I'm a passionate startup founder and full-stack developer building the future of AI-powered healthcare. At **Enfibio**, we craft intelligent digital solutions that make healthcare accessible, accurate, and affordable. From concept to deployment — I build end-to-end products that scale.
 
-![Coding GIF](https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif)
+![Coding GIF](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
 ## 🛠️ Tech Stack
 
@@ -68,7 +68,7 @@ I'm a passionate startup founder and full-stack developer building the future of
       <code>Next.js</code> <code>Node.js</code> <code>AWS</code>
     </td>
     <td>
-      <strong> Batfolio</strong><br/>
+      <strong>💼 Batfolio</strong><br/>
       Modern portfolio template for creators<br/>
       <code>Next.js</code> <code>Tailwind</code>
     </td>
